@@ -8,6 +8,9 @@ const TopBanner = () => {
           Free Shipping From 60 RM Spend Across Malaysia. & 5% OFF On All Kiwi
           Towels & Foutas !
         </p>
+        <p className="text-xs sm:text-sm">
+          5% OFF On All Kiwi Items With Code: KIWI
+        </p>
       </div>
     </div>
   );
